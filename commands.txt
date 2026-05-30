@@ -1,0 +1,8 @@
+add --description "Utilities" --amount 20 --expense-category UTILITIES
+add --description "Transportation" --amount 5 --expense-category TRANSPORTATION
+add --description "Consumption" --amount 30 --expense-category CONSUMPTION
+add --description "Health Care" --amount 100 --expense-category HEALTH_CARE
+add --description "Lifestyle" --amount 50 --expense-category LIFESTYLE
+add --description "Miscellaneous" --amount 25 --expense-category MISCELLANEOUS
+
+set-budget --description "May 2026 Budget" --max-amount 100 --year 2026 --month 5
